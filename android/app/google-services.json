@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "870417814380",
+    "firebase_url": "https://iot-esp32prokon-default-rtdb.firebaseio.com",
+    "project_id": "iot-esp32prokon",
+    "storage_bucket": "iot-esp32prokon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:870417814380:android:00366fc32b0b21c1601949",
+        "android_client_info": {
+          "package_name": "com.example.dryshoe_kuai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbAWHjXiwEXteZ-u1phjMBLeJxFekg3y8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

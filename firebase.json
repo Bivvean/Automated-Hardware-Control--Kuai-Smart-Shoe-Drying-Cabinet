@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"iot-esp32prokon","appId":"1:870417814380:android:00366fc32b0b21c1601949","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"iot-esp32prokon","configurations":{"android":"1:870417814380:android:00366fc32b0b21c1601949","web":"1:870417814380:web:89dd7e709d293f89601949"}}}}}}
