@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../esp32-prokon"
+		},
+		{
+			"name": "iot-prokon",
+			"path": "Projects/iot-prokon"
+		}
+	],
+	"settings": {}
+}
