@@ -301,26 +301,41 @@ class _LayerDetailScreenState extends State<LayerDetailScreen> {
     );
   }
 
-  Widget _buildQuickButtons() {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.center,
-      children: [5, 10, 15, 30]
-          .map(
-            (m) => Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 4),
-              child: ActionChip(
-                label: Text('${m}m'),
-                onPressed: () => setState(() {
+ Widget _buildQuickButtons() {
+  return Row(
+    mainAxisAlignment: MainAxisAlignment.center,
+    children: [5, 10, 15, 30]
+        .map(
+          (m) => Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4),
+            child: ActionChip(
+              backgroundColor: primaryBlue.withOpacity(0.1),
+              label: Text('${m}m', style: const TextStyle(color: primaryBlue)),
+              onPressed: () {
+                setState(() {
+                  // 1. Update nilai di pemilih waktu (UI)
                   _selectedHours = 0;
                   _selectedMinutes = m;
                   _selectedSeconds = 0;
-                }),
-              ),
+                  
+                  // 2. Langsung jalankan logika timer dengan durasi baru
+                  _startTimerLogic(); 
+                });
+                
+                // Memberikan feedback suara/getar ringan (opsional)
+                ScaffoldMessenger.of(context).showSnackBar(
+                  SnackBar(
+                    content: Text('Fan ${_currentLayerIndex + 1} diset ke $m menit'),
+                    duration: const Duration(seconds: 1),
+                  ),
+                );
+              },
             ),
-          )
-          .toList(),
-    );
-  }
+          ),
+        )
+        .toList(),
+  );
+}
 
   Widget _buildControlRow() {
     return Row(
