@@ -16,6 +16,7 @@
 
 ## 🛠️ Stack Teknologi
 - **Mobile App:** Flutter (Dart)
+- Used VSCode / Android Studio
 - **Microcontroller:** ESP32
 - **Hardware Components:** Relay Module, Heating Element, DC Fans.
 - **Protocol:** HTTP
